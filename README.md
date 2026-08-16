@@ -2,9 +2,9 @@
 
 A full-stack **Employee Management System (EMS)** built using the **MERN stack**. The application provides authentication, employee management, task assignment, task tracking, and role-based dashboards for administrators and employees.
 
-## 🚀 Features
+## Features
 
-### 🔐 Authentication
+### Authentication
 
 * Admin and employee login
 * JWT-based authentication
@@ -13,7 +13,7 @@ A full-stack **Employee Management System (EMS)** built using the **MERN stack**
 * Reset password functionality
 * Secure authentication middleware
 
-### 👨‍💼 Admin Dashboard
+### Admin Dashboard
 
 * View employee information
 * Add new employees
@@ -22,7 +22,7 @@ A full-stack **Employee Management System (EMS)** built using the **MERN stack**
 * Monitor task status
 * Manage employee-related operations
 
-### 👨‍💻 Employee Dashboard
+### Employee Dashboard
 
 * View assigned tasks
 * View new tasks
@@ -31,7 +31,7 @@ A full-stack **Employee Management System (EMS)** built using the **MERN stack**
 * View failed tasks
 * Update task status
 
-### 📋 Task Management
+### Task Management
 
 * Create and assign tasks
 * Task descriptions
@@ -39,7 +39,7 @@ A full-stack **Employee Management System (EMS)** built using the **MERN stack**
 * Task status tracking
 * Active, completed, failed, and new task categories
 
-### 📧 Email Functionality
+### Email Functionality
 
 * Password reset emails
 * Custom email templates
@@ -137,7 +137,7 @@ Employee-Management-System/
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the Repository
 
@@ -264,7 +264,7 @@ Open that URL in your browser.
 
 ---
 
-## 🔑 Authentication
+## Authentication
 
 The application uses **JWT (JSON Web Tokens)** for authentication.
 
@@ -288,7 +288,7 @@ Authorized User
 
 ---
 
-## 📊 Task Status
+## Task Status
 
 Tasks are categorized into different states:
 
@@ -301,7 +301,7 @@ Tasks are categorized into different states:
 
 ---
 
-## 🔒 Security
+## Security
 
 The project follows basic security practices including:
 
@@ -314,7 +314,7 @@ The project follows basic security practices including:
 
 ---
 
-## 🧪 Development
+## Development
 
 To check the current Git status:
 
@@ -332,7 +332,7 @@ git push
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 Possible future enhancements include:
 
